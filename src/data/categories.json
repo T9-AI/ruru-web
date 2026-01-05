@@ -1,0 +1,68 @@
+[
+  {
+    "id": "scarves",
+    "name_ar": "سكارفات",
+    "name_en": "Scarves",
+    "children": [
+      {
+        "id": "silk-scarves",
+        "name_ar": "سكارف حرير",
+        "name_en": "Silk Scarves"
+      },
+      {
+        "id": "cotton-scarves",
+        "name_ar": "سكارف قطن",
+        "name_en": "Cotton Scarves"
+      },
+      {
+        "id": "gift-sets",
+        "name_ar": "بوكس هدايا",
+        "name_en": "Gift Sets"
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "name_ar": "المنزل",
+    "name_en": "Home",
+    "children": [
+      {
+        "id": "bedding",
+        "name_ar": "مفارش",
+        "name_en": "Bedding"
+      },
+      {
+        "id": "decor",
+        "name_ar": "ديكور",
+        "name_en": "Decor"
+      },
+      {
+        "id": "candles",
+        "name_ar": "شموع",
+        "name_en": "Candles"
+      }
+    ]
+  },
+  {
+    "id": "sleepwear",
+    "name_ar": "بجامات",
+    "name_en": "Sleepwear",
+    "children": [
+      {
+        "id": "sets",
+        "name_ar": "طقم",
+        "name_en": "Sets"
+      },
+      {
+        "id": "robes",
+        "name_ar": "روب",
+        "name_en": "Robes"
+      },
+      {
+        "id": "winter",
+        "name_ar": "شتوي",
+        "name_en": "Winter"
+      }
+    ]
+  }
+]

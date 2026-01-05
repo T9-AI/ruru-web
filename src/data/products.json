@@ -1,0 +1,1545 @@
+[
+  {
+    "id": "p1002",
+    "category": "scarves",
+    "subcategory": "silk-scarves",
+    "name_ar": "سكارف حرير — موديل 1",
+    "name_en": "Silk Scarves — Model 1",
+    "price_ils": 173,
+    "old_price_ils": 193,
+    "rating": 4.3,
+    "reviews": 55,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1002a/900/1100",
+      "https://picsum.photos/seed/1002b/900/1100",
+      "https://picsum.photos/seed/1002c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-20"
+  },
+  {
+    "id": "p1003",
+    "category": "scarves",
+    "subcategory": "silk-scarves",
+    "name_ar": "سكارف حرير — موديل 2",
+    "name_en": "Silk Scarves — Model 2",
+    "price_ils": 75,
+    "old_price_ils": 95,
+    "rating": 4.6,
+    "reviews": 165,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1003a/900/1100",
+      "https://picsum.photos/seed/1003b/900/1100",
+      "https://picsum.photos/seed/1003c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-23"
+  },
+  {
+    "id": "p1004",
+    "category": "scarves",
+    "subcategory": "silk-scarves",
+    "name_ar": "سكارف حرير — موديل 3",
+    "name_en": "Silk Scarves — Model 3",
+    "price_ils": 170,
+    "old_price_ils": 205,
+    "rating": 4.2,
+    "reviews": 68,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1004a/900/1100",
+      "https://picsum.photos/seed/1004b/900/1100",
+      "https://picsum.photos/seed/1004c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-17"
+  },
+  {
+    "id": "p1005",
+    "category": "scarves",
+    "subcategory": "silk-scarves",
+    "name_ar": "سكارف حرير — موديل 4",
+    "name_en": "Silk Scarves — Model 4",
+    "price_ils": 206,
+    "old_price_ils": 206,
+    "rating": 4.8,
+    "reviews": 106,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1005a/900/1100",
+      "https://picsum.photos/seed/1005b/900/1100",
+      "https://picsum.photos/seed/1005c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-22"
+  },
+  {
+    "id": "p1006",
+    "category": "scarves",
+    "subcategory": "silk-scarves",
+    "name_ar": "سكارف حرير — موديل 5",
+    "name_en": "Silk Scarves — Model 5",
+    "price_ils": 112,
+    "old_price_ils": 147,
+    "rating": 4.9,
+    "reviews": 205,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1006a/900/1100",
+      "https://picsum.photos/seed/1006b/900/1100",
+      "https://picsum.photos/seed/1006c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-09"
+  },
+  {
+    "id": "p1007",
+    "category": "scarves",
+    "subcategory": "silk-scarves",
+    "name_ar": "سكارف حرير — موديل 6",
+    "name_en": "Silk Scarves — Model 6",
+    "price_ils": 142,
+    "old_price_ils": 142,
+    "rating": 4.3,
+    "reviews": 234,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1007a/900/1100",
+      "https://picsum.photos/seed/1007b/900/1100",
+      "https://picsum.photos/seed/1007c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-13"
+  },
+  {
+    "id": "p1008",
+    "category": "scarves",
+    "subcategory": "cotton-scarves",
+    "name_ar": "سكارف قطن — موديل 1",
+    "name_en": "Cotton Scarves — Model 1",
+    "price_ils": 180,
+    "old_price_ils": 180,
+    "rating": 4.1,
+    "reviews": 116,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1008a/900/1100",
+      "https://picsum.photos/seed/1008b/900/1100",
+      "https://picsum.photos/seed/1008c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-25"
+  },
+  {
+    "id": "p1009",
+    "category": "scarves",
+    "subcategory": "cotton-scarves",
+    "name_ar": "سكارف قطن — موديل 2",
+    "name_en": "Cotton Scarves — Model 2",
+    "price_ils": 203,
+    "old_price_ils": 203,
+    "rating": 4.9,
+    "reviews": 59,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1009a/900/1100",
+      "https://picsum.photos/seed/1009b/900/1100",
+      "https://picsum.photos/seed/1009c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-05"
+  },
+  {
+    "id": "p1010",
+    "category": "scarves",
+    "subcategory": "cotton-scarves",
+    "name_ar": "سكارف قطن — موديل 3",
+    "name_en": "Cotton Scarves — Model 3",
+    "price_ils": 193,
+    "old_price_ils": 193,
+    "rating": 4.6,
+    "reviews": 154,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1010a/900/1100",
+      "https://picsum.photos/seed/1010b/900/1100",
+      "https://picsum.photos/seed/1010c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-03"
+  },
+  {
+    "id": "p1011",
+    "category": "scarves",
+    "subcategory": "cotton-scarves",
+    "name_ar": "سكارف قطن — موديل 4",
+    "name_en": "Cotton Scarves — Model 4",
+    "price_ils": 156,
+    "old_price_ils": 156,
+    "rating": 4.7,
+    "reviews": 31,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1011a/900/1100",
+      "https://picsum.photos/seed/1011b/900/1100",
+      "https://picsum.photos/seed/1011c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-02"
+  },
+  {
+    "id": "p1012",
+    "category": "scarves",
+    "subcategory": "cotton-scarves",
+    "name_ar": "سكارف قطن — موديل 5",
+    "name_en": "Cotton Scarves — Model 5",
+    "price_ils": 124,
+    "old_price_ils": 124,
+    "rating": 4.8,
+    "reviews": 196,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1012a/900/1100",
+      "https://picsum.photos/seed/1012b/900/1100",
+      "https://picsum.photos/seed/1012c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-08"
+  },
+  {
+    "id": "p1013",
+    "category": "scarves",
+    "subcategory": "cotton-scarves",
+    "name_ar": "سكارف قطن — موديل 6",
+    "name_en": "Cotton Scarves — Model 6",
+    "price_ils": 96,
+    "old_price_ils": 96,
+    "rating": 4.8,
+    "reviews": 224,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1013a/900/1100",
+      "https://picsum.photos/seed/1013b/900/1100",
+      "https://picsum.photos/seed/1013c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-28"
+  },
+  {
+    "id": "p1014",
+    "category": "scarves",
+    "subcategory": "gift-sets",
+    "name_ar": "بوكس هدايا — موديل 1",
+    "name_en": "Gift Sets — Model 1",
+    "price_ils": 204,
+    "old_price_ils": 224,
+    "rating": 4.5,
+    "reviews": 110,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1014a/900/1100",
+      "https://picsum.photos/seed/1014b/900/1100",
+      "https://picsum.photos/seed/1014c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-26"
+  },
+  {
+    "id": "p1015",
+    "category": "scarves",
+    "subcategory": "gift-sets",
+    "name_ar": "بوكس هدايا — موديل 2",
+    "name_en": "Gift Sets — Model 2",
+    "price_ils": 210,
+    "old_price_ils": 230,
+    "rating": 4.1,
+    "reviews": 36,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1015a/900/1100",
+      "https://picsum.photos/seed/1015b/900/1100",
+      "https://picsum.photos/seed/1015c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-09"
+  },
+  {
+    "id": "p1016",
+    "category": "scarves",
+    "subcategory": "gift-sets",
+    "name_ar": "بوكس هدايا — موديل 3",
+    "name_en": "Gift Sets — Model 3",
+    "price_ils": 138,
+    "old_price_ils": 138,
+    "rating": 4.4,
+    "reviews": 80,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1016a/900/1100",
+      "https://picsum.photos/seed/1016b/900/1100",
+      "https://picsum.photos/seed/1016c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-13"
+  },
+  {
+    "id": "p1017",
+    "category": "scarves",
+    "subcategory": "gift-sets",
+    "name_ar": "بوكس هدايا — موديل 4",
+    "name_en": "Gift Sets — Model 4",
+    "price_ils": 198,
+    "old_price_ils": 233,
+    "rating": 4.5,
+    "reviews": 189,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1017a/900/1100",
+      "https://picsum.photos/seed/1017b/900/1100",
+      "https://picsum.photos/seed/1017c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-21"
+  },
+  {
+    "id": "p1018",
+    "category": "scarves",
+    "subcategory": "gift-sets",
+    "name_ar": "بوكس هدايا — موديل 5",
+    "name_en": "Gift Sets — Model 5",
+    "price_ils": 114,
+    "old_price_ils": 114,
+    "rating": 5.0,
+    "reviews": 110,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1018a/900/1100",
+      "https://picsum.photos/seed/1018b/900/1100",
+      "https://picsum.photos/seed/1018c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-22"
+  },
+  {
+    "id": "p1019",
+    "category": "scarves",
+    "subcategory": "gift-sets",
+    "name_ar": "بوكس هدايا — موديل 6",
+    "name_en": "Gift Sets — Model 6",
+    "price_ils": 129,
+    "old_price_ils": 129,
+    "rating": 4.7,
+    "reviews": 232,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1019a/900/1100",
+      "https://picsum.photos/seed/1019b/900/1100",
+      "https://picsum.photos/seed/1019c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-26"
+  },
+  {
+    "id": "p1020",
+    "category": "home",
+    "subcategory": "bedding",
+    "name_ar": "مفارش — موديل 1",
+    "name_en": "Bedding — Model 1",
+    "price_ils": 99,
+    "old_price_ils": 119,
+    "rating": 5.0,
+    "reviews": 38,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1020a/900/1100",
+      "https://picsum.photos/seed/1020b/900/1100",
+      "https://picsum.photos/seed/1020c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-02"
+  },
+  {
+    "id": "p1021",
+    "category": "home",
+    "subcategory": "bedding",
+    "name_ar": "مفارش — موديل 2",
+    "name_en": "Bedding — Model 2",
+    "price_ils": 170,
+    "old_price_ils": 170,
+    "rating": 4.8,
+    "reviews": 83,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1021a/900/1100",
+      "https://picsum.photos/seed/1021b/900/1100",
+      "https://picsum.photos/seed/1021c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-05"
+  },
+  {
+    "id": "p1022",
+    "category": "home",
+    "subcategory": "bedding",
+    "name_ar": "مفارش — موديل 3",
+    "name_en": "Bedding — Model 3",
+    "price_ils": 178,
+    "old_price_ils": 198,
+    "rating": 4.2,
+    "reviews": 30,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1022a/900/1100",
+      "https://picsum.photos/seed/1022b/900/1100",
+      "https://picsum.photos/seed/1022c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-14"
+  },
+  {
+    "id": "p1023",
+    "category": "home",
+    "subcategory": "bedding",
+    "name_ar": "مفارش — موديل 4",
+    "name_en": "Bedding — Model 4",
+    "price_ils": 170,
+    "old_price_ils": 170,
+    "rating": 4.7,
+    "reviews": 203,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1023a/900/1100",
+      "https://picsum.photos/seed/1023b/900/1100",
+      "https://picsum.photos/seed/1023c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-25"
+  },
+  {
+    "id": "p1024",
+    "category": "home",
+    "subcategory": "bedding",
+    "name_ar": "مفارش — موديل 5",
+    "name_en": "Bedding — Model 5",
+    "price_ils": 207,
+    "old_price_ils": 242,
+    "rating": 4.4,
+    "reviews": 20,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1024a/900/1100",
+      "https://picsum.photos/seed/1024b/900/1100",
+      "https://picsum.photos/seed/1024c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-26"
+  },
+  {
+    "id": "p1025",
+    "category": "home",
+    "subcategory": "bedding",
+    "name_ar": "مفارش — موديل 6",
+    "name_en": "Bedding — Model 6",
+    "price_ils": 216,
+    "old_price_ils": 216,
+    "rating": 4.2,
+    "reviews": 210,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1025a/900/1100",
+      "https://picsum.photos/seed/1025b/900/1100",
+      "https://picsum.photos/seed/1025c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-06"
+  },
+  {
+    "id": "p1026",
+    "category": "home",
+    "subcategory": "decor",
+    "name_ar": "ديكور — موديل 1",
+    "name_en": "Decor — Model 1",
+    "price_ils": 176,
+    "old_price_ils": 211,
+    "rating": 4.6,
+    "reviews": 147,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1026a/900/1100",
+      "https://picsum.photos/seed/1026b/900/1100",
+      "https://picsum.photos/seed/1026c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-18"
+  },
+  {
+    "id": "p1027",
+    "category": "home",
+    "subcategory": "decor",
+    "name_ar": "ديكور — موديل 2",
+    "name_en": "Decor — Model 2",
+    "price_ils": 178,
+    "old_price_ils": 198,
+    "rating": 4.6,
+    "reviews": 174,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1027a/900/1100",
+      "https://picsum.photos/seed/1027b/900/1100",
+      "https://picsum.photos/seed/1027c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-17"
+  },
+  {
+    "id": "p1028",
+    "category": "home",
+    "subcategory": "decor",
+    "name_ar": "ديكور — موديل 3",
+    "name_en": "Decor — Model 3",
+    "price_ils": 189,
+    "old_price_ils": 189,
+    "rating": 4.9,
+    "reviews": 154,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1028a/900/1100",
+      "https://picsum.photos/seed/1028b/900/1100",
+      "https://picsum.photos/seed/1028c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-24"
+  },
+  {
+    "id": "p1029",
+    "category": "home",
+    "subcategory": "decor",
+    "name_ar": "ديكور — موديل 4",
+    "name_en": "Decor — Model 4",
+    "price_ils": 90,
+    "old_price_ils": 90,
+    "rating": 4.2,
+    "reviews": 133,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1029a/900/1100",
+      "https://picsum.photos/seed/1029b/900/1100",
+      "https://picsum.photos/seed/1029c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-21"
+  },
+  {
+    "id": "p1030",
+    "category": "home",
+    "subcategory": "decor",
+    "name_ar": "ديكور — موديل 5",
+    "name_en": "Decor — Model 5",
+    "price_ils": 68,
+    "old_price_ils": 68,
+    "rating": 4.4,
+    "reviews": 232,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1030a/900/1100",
+      "https://picsum.photos/seed/1030b/900/1100",
+      "https://picsum.photos/seed/1030c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-27"
+  },
+  {
+    "id": "p1031",
+    "category": "home",
+    "subcategory": "decor",
+    "name_ar": "ديكور — موديل 6",
+    "name_en": "Decor — Model 6",
+    "price_ils": 201,
+    "old_price_ils": 236,
+    "rating": 4.9,
+    "reviews": 17,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1031a/900/1100",
+      "https://picsum.photos/seed/1031b/900/1100",
+      "https://picsum.photos/seed/1031c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-14"
+  },
+  {
+    "id": "p1032",
+    "category": "home",
+    "subcategory": "candles",
+    "name_ar": "شموع — موديل 1",
+    "name_en": "Candles — Model 1",
+    "price_ils": 205,
+    "old_price_ils": 205,
+    "rating": 4.2,
+    "reviews": 16,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1032a/900/1100",
+      "https://picsum.photos/seed/1032b/900/1100",
+      "https://picsum.photos/seed/1032c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-01"
+  },
+  {
+    "id": "p1033",
+    "category": "home",
+    "subcategory": "candles",
+    "name_ar": "شموع — موديل 2",
+    "name_en": "Candles — Model 2",
+    "price_ils": 145,
+    "old_price_ils": 180,
+    "rating": 4.6,
+    "reviews": 129,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1033a/900/1100",
+      "https://picsum.photos/seed/1033b/900/1100",
+      "https://picsum.photos/seed/1033c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-03"
+  },
+  {
+    "id": "p1034",
+    "category": "home",
+    "subcategory": "candles",
+    "name_ar": "شموع — موديل 3",
+    "name_en": "Candles — Model 3",
+    "price_ils": 137,
+    "old_price_ils": 137,
+    "rating": 4.5,
+    "reviews": 122,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1034a/900/1100",
+      "https://picsum.photos/seed/1034b/900/1100",
+      "https://picsum.photos/seed/1034c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-27"
+  },
+  {
+    "id": "p1035",
+    "category": "home",
+    "subcategory": "candles",
+    "name_ar": "شموع — موديل 4",
+    "name_en": "Candles — Model 4",
+    "price_ils": 90,
+    "old_price_ils": 90,
+    "rating": 4.9,
+    "reviews": 179,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1035a/900/1100",
+      "https://picsum.photos/seed/1035b/900/1100",
+      "https://picsum.photos/seed/1035c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-07"
+  },
+  {
+    "id": "p1036",
+    "category": "home",
+    "subcategory": "candles",
+    "name_ar": "شموع — موديل 5",
+    "name_en": "Candles — Model 5",
+    "price_ils": 111,
+    "old_price_ils": 111,
+    "rating": 4.2,
+    "reviews": 38,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1036a/900/1100",
+      "https://picsum.photos/seed/1036b/900/1100",
+      "https://picsum.photos/seed/1036c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-04"
+  },
+  {
+    "id": "p1037",
+    "category": "home",
+    "subcategory": "candles",
+    "name_ar": "شموع — موديل 6",
+    "name_en": "Candles — Model 6",
+    "price_ils": 61,
+    "old_price_ils": 96,
+    "rating": 4.7,
+    "reviews": 59,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1037a/900/1100",
+      "https://picsum.photos/seed/1037b/900/1100",
+      "https://picsum.photos/seed/1037c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-01"
+  },
+  {
+    "id": "p1038",
+    "category": "sleepwear",
+    "subcategory": "sets",
+    "name_ar": "طقم — موديل 1",
+    "name_en": "Sets — Model 1",
+    "price_ils": 120,
+    "old_price_ils": 120,
+    "rating": 4.1,
+    "reviews": 72,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1038a/900/1100",
+      "https://picsum.photos/seed/1038b/900/1100",
+      "https://picsum.photos/seed/1038c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-02"
+  },
+  {
+    "id": "p1039",
+    "category": "sleepwear",
+    "subcategory": "sets",
+    "name_ar": "طقم — موديل 2",
+    "name_en": "Sets — Model 2",
+    "price_ils": 119,
+    "old_price_ils": 154,
+    "rating": 4.9,
+    "reviews": 162,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1039a/900/1100",
+      "https://picsum.photos/seed/1039b/900/1100",
+      "https://picsum.photos/seed/1039c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-05"
+  },
+  {
+    "id": "p1040",
+    "category": "sleepwear",
+    "subcategory": "sets",
+    "name_ar": "طقم — موديل 3",
+    "name_en": "Sets — Model 3",
+    "price_ils": 131,
+    "old_price_ils": 131,
+    "rating": 4.8,
+    "reviews": 98,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1040a/900/1100",
+      "https://picsum.photos/seed/1040b/900/1100",
+      "https://picsum.photos/seed/1040c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-28"
+  },
+  {
+    "id": "p1041",
+    "category": "sleepwear",
+    "subcategory": "sets",
+    "name_ar": "طقم — موديل 4",
+    "name_en": "Sets — Model 4",
+    "price_ils": 79,
+    "old_price_ils": 79,
+    "rating": 4.4,
+    "reviews": 71,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1041a/900/1100",
+      "https://picsum.photos/seed/1041b/900/1100",
+      "https://picsum.photos/seed/1041c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-19"
+  },
+  {
+    "id": "p1042",
+    "category": "sleepwear",
+    "subcategory": "sets",
+    "name_ar": "طقم — موديل 5",
+    "name_en": "Sets — Model 5",
+    "price_ils": 143,
+    "old_price_ils": 178,
+    "rating": 4.5,
+    "reviews": 28,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1042a/900/1100",
+      "https://picsum.photos/seed/1042b/900/1100",
+      "https://picsum.photos/seed/1042c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-15"
+  },
+  {
+    "id": "p1043",
+    "category": "sleepwear",
+    "subcategory": "sets",
+    "name_ar": "طقم — موديل 6",
+    "name_en": "Sets — Model 6",
+    "price_ils": 211,
+    "old_price_ils": 246,
+    "rating": 4.5,
+    "reviews": 55,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1043a/900/1100",
+      "https://picsum.photos/seed/1043b/900/1100",
+      "https://picsum.photos/seed/1043c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-11"
+  },
+  {
+    "id": "p1044",
+    "category": "sleepwear",
+    "subcategory": "robes",
+    "name_ar": "روب — موديل 1",
+    "name_en": "Robes — Model 1",
+    "price_ils": 78,
+    "old_price_ils": 78,
+    "rating": 4.4,
+    "reviews": 14,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1044a/900/1100",
+      "https://picsum.photos/seed/1044b/900/1100",
+      "https://picsum.photos/seed/1044c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-22"
+  },
+  {
+    "id": "p1045",
+    "category": "sleepwear",
+    "subcategory": "robes",
+    "name_ar": "روب — موديل 2",
+    "name_en": "Robes — Model 2",
+    "price_ils": 90,
+    "old_price_ils": 90,
+    "rating": 4.4,
+    "reviews": 122,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1045a/900/1100",
+      "https://picsum.photos/seed/1045b/900/1100",
+      "https://picsum.photos/seed/1045c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-03"
+  },
+  {
+    "id": "p1046",
+    "category": "sleepwear",
+    "subcategory": "robes",
+    "name_ar": "روب — موديل 3",
+    "name_en": "Robes — Model 3",
+    "price_ils": 59,
+    "old_price_ils": 94,
+    "rating": 4.5,
+    "reviews": 229,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1046a/900/1100",
+      "https://picsum.photos/seed/1046b/900/1100",
+      "https://picsum.photos/seed/1046c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-23"
+  },
+  {
+    "id": "p1047",
+    "category": "sleepwear",
+    "subcategory": "robes",
+    "name_ar": "روب — موديل 4",
+    "name_en": "Robes — Model 4",
+    "price_ils": 55,
+    "old_price_ils": 75,
+    "rating": 4.9,
+    "reviews": 60,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1047a/900/1100",
+      "https://picsum.photos/seed/1047b/900/1100",
+      "https://picsum.photos/seed/1047c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-11"
+  },
+  {
+    "id": "p1048",
+    "category": "sleepwear",
+    "subcategory": "robes",
+    "name_ar": "روب — موديل 5",
+    "name_en": "Robes — Model 5",
+    "price_ils": 65,
+    "old_price_ils": 65,
+    "rating": 4.2,
+    "reviews": 49,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1048a/900/1100",
+      "https://picsum.photos/seed/1048b/900/1100",
+      "https://picsum.photos/seed/1048c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-13"
+  },
+  {
+    "id": "p1049",
+    "category": "sleepwear",
+    "subcategory": "robes",
+    "name_ar": "روب — موديل 6",
+    "name_en": "Robes — Model 6",
+    "price_ils": 205,
+    "old_price_ils": 205,
+    "rating": 4.6,
+    "reviews": 99,
+    "badge": "Bestseller",
+    "images": [
+      "https://picsum.photos/seed/1049a/900/1100",
+      "https://picsum.photos/seed/1049b/900/1100",
+      "https://picsum.photos/seed/1049c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-11"
+  },
+  {
+    "id": "p1050",
+    "category": "sleepwear",
+    "subcategory": "winter",
+    "name_ar": "شتوي — موديل 1",
+    "name_en": "Winter — Model 1",
+    "price_ils": 153,
+    "old_price_ils": 153,
+    "rating": 4.8,
+    "reviews": 206,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1050a/900/1100",
+      "https://picsum.photos/seed/1050b/900/1100",
+      "https://picsum.photos/seed/1050c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-10"
+  },
+  {
+    "id": "p1051",
+    "category": "sleepwear",
+    "subcategory": "winter",
+    "name_ar": "شتوي — موديل 2",
+    "name_en": "Winter — Model 2",
+    "price_ils": 60,
+    "old_price_ils": 80,
+    "rating": 4.5,
+    "reviews": 229,
+    "badge": "Limited",
+    "images": [
+      "https://picsum.photos/seed/1051a/900/1100",
+      "https://picsum.photos/seed/1051b/900/1100",
+      "https://picsum.photos/seed/1051c/900/1100"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-10"
+  },
+  {
+    "id": "p1052",
+    "category": "sleepwear",
+    "subcategory": "winter",
+    "name_ar": "شتوي — موديل 3",
+    "name_en": "Winter — Model 3",
+    "price_ils": 91,
+    "old_price_ils": 126,
+    "rating": 4.5,
+    "reviews": 67,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1052a/900/1100",
+      "https://picsum.photos/seed/1052b/900/1100",
+      "https://picsum.photos/seed/1052c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-24"
+  },
+  {
+    "id": "p1053",
+    "category": "sleepwear",
+    "subcategory": "winter",
+    "name_ar": "شتوي — موديل 4",
+    "name_en": "Winter — Model 4",
+    "price_ils": 143,
+    "old_price_ils": 143,
+    "rating": 4.6,
+    "reviews": 96,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1053a/900/1100",
+      "https://picsum.photos/seed/1053b/900/1100",
+      "https://picsum.photos/seed/1053c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-15"
+  },
+  {
+    "id": "p1054",
+    "category": "sleepwear",
+    "subcategory": "winter",
+    "name_ar": "شتوي — موديل 5",
+    "name_en": "Winter — Model 5",
+    "price_ils": 89,
+    "old_price_ils": 109,
+    "rating": 4.3,
+    "reviews": 147,
+    "badge": "New",
+    "images": [
+      "https://picsum.photos/seed/1054a/900/1100",
+      "https://picsum.photos/seed/1054b/900/1100",
+      "https://picsum.photos/seed/1054c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-17"
+  },
+  {
+    "id": "p1055",
+    "category": "sleepwear",
+    "subcategory": "winter",
+    "name_ar": "شتوي — موديل 6",
+    "name_en": "Winter — Model 6",
+    "price_ils": 106,
+    "old_price_ils": 141,
+    "rating": 4.1,
+    "reviews": 150,
+    "badge": "",
+    "images": [
+      "https://picsum.photos/seed/1055a/900/1100",
+      "https://picsum.photos/seed/1055b/900/1100",
+      "https://picsum.photos/seed/1055c/900/1100"
+    ],
+    "colors": [
+      "Cream",
+      "Blush",
+      "Mint"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description_ar": "قطعة راقية بخامة ناعمة ولمسة فاخرة. مناسبة للاستخدام اليومي والهدايا.",
+    "description_en": "A refined piece with a soft premium feel. Perfect for daily wear and gifting.",
+    "created_at": "2025-12-12"
+  }
+]
